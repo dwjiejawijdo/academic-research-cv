@@ -19,3 +19,6 @@ Thumbs.db
 private-denylist.txt
 tmp/
 output/
+_redaction_work/
+!assets/
+!assets/*-cv-redacted.png
