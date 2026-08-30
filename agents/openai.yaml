@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术科研简历"
+  short_description: "制作申博、RA 与科研岗位学术简历"
+  default_prompt: "请根据我的原始简历和补充材料，为博士申请、RA 申请或科研岗位制作一份真实、重点明确的学术简历。"
