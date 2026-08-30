@@ -14,6 +14,10 @@ BLOCKED_EXTENSIONS = {
     ".doc", ".docx", ".pdf", ".png", ".jpg", ".jpeg", ".webp", ".gif",
     ".ppt", ".pptx", ".xls", ".xlsx", ".zip", ".7z", ".rar",
 }
+ALLOWED_PUBLIC_ARTIFACTS = {
+    "assets/chinese-cv-redacted.png",
+    "assets/english-cv-redacted.png",
+}
 SKIP_DIRS = {".git", "__pycache__", ".venv", "venv"}
 PATTERNS = {
     "邮箱": re.compile(r"(?i)\b[A-Z0-9._%+-]+@(?!example\.(?:com|org|net)\b)[A-Z0-9.-]+\.[A-Z]{2,}\b"),
@@ -46,8 +50,11 @@ def main() -> int:
     for path in iter_files(root):
         rel = path.relative_to(root)
         suffix = path.suffix.lower()
-        if suffix in BLOCKED_EXTENSIONS:
+        normalized = rel.as_posix()
+        if suffix in BLOCKED_EXTENSIONS and normalized not in ALLOWED_PUBLIC_ARTIFACTS:
             findings.append(f"禁止上传的文件：{rel}")
+            continue
+        if normalized in ALLOWED_PUBLIC_ARTIFACTS:
             continue
         if suffix not in TEXT_EXTENSIONS and path.name not in {"LICENSE", ".gitignore"}:
             continue
