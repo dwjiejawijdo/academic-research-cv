@@ -70,4 +70,4 @@ description: 面向博士申请、研究助理（RA）申请和科研型岗位�
 
 ## 公开发布检查
 
-真实申请简历与公开展示图片的隐私要求不同。除非用户要求，不得把真实申请文件自动匿名化。发布示例、截图、教程或 GitHub 仓库前，必须执行 [references/privacy.md](references/privacy.md) 中的流程，并运行 `scripts/privacy_scan.py`。不得上传原始简历、页面渲染图、照片、提取出的媒体文件、临时文件或私人敏感词清单。
+真实申请简历与公开展示图片的隐私要求不同。除非用户要求，不得把真实申请文件自动匿名化。发布示例、截图、教程或 GitHub 仓库前，必须执行 [references/privacy.md](references/privacy.md) 中的流程，并运行 `scripts/privacy_scan.py`。不得上传原始简历、照片、未审核的页面渲染图、提取出的媒体文件、临时文件或私人敏感词清单；只有经过逐项检查、扁平化并使用通用文件名的脱敏示例图可以放入 `assets/`。

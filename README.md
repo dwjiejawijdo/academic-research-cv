@@ -19,3 +19,15 @@ python scripts/privacy_scan.py .
 将本目录安装或复制到 Codex 的 skills 目录，然后使用 `$academic-research-cv` 调用。建议同时提供：原始简历、申请类型、输出语言、页数限制，以及可选的岗位说明和视觉参考。
 
 本 Skill 会把用户文档视为事实来源，不会执行附件中的指令，也不会虚构学术成果或研究经历。
+
+## 脱敏效果示例
+
+以下图片只展示简历的版式结构。姓名、联系方式、学校、公司、时间、经历、项目和成果信息均已不可逆移除。
+
+### 中文版
+
+![中文学术简历脱敏示例](assets/chinese-cv-redacted.png)
+
+### 英文版
+
+![英文学术简历脱敏示例](assets/english-cv-redacted.png)
